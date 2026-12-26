@@ -17,3 +17,7 @@ Newest first. Open a folder to read the full profile; where available, a red/pur
 The two critical-infrastructure profiles (Sandworm, Volt Typhoon) are deliberately detection-first — see each report's *Adversary Emulation — Scope & Rationale* section for why.
 
 All reports are TLP:CLEAR and compiled from open-source vendor, government and court reporting, cited in each profile.
+
+---
+
+Part of [Sector 0 Cyber](https://sector0cyber.com)
